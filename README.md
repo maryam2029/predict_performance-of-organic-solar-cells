@@ -15,12 +15,3 @@ An applied Data Science and Machine Learning project for analyzing Organic Solar
 
 ---
 
-## 🗂️ Repository Structure
-
-```text
-solar-panel-performance-analysis/
-├── notebooks/                   # EDA, preprocessing, training, and ablation cells
-├── cv_results_summary.csv       # GroupKFold summary metrics (MAE, RMSE, R2)
-├── solar_pce_rf_pipeline.joblib # End-to-end Pipeline (Preprocessing + RandomForestRegressor)
-├── solar_pce_meta.joblib        # Feature column metadata for inference
-└── README.md
